@@ -303,6 +303,7 @@ em { font-style: italic; }
 .venue-eccv { background: rgba(240,86,111,.13); color: #cf3b54; }
 .venue-arxiv { background: rgba(179,27,27,.10); color: #b31b1b; }
 .venue-neurips { background: rgba(214,137,16,.14); color: #a05f00; }
+.venue-aaai { background: rgba(0,94,184,.12); color: #0b5cad; }
 .venue-review { background: rgba(90,100,120,.12); color: #4a5468; }
 .paper-title { font-size: 1.34rem; font-weight: 700; letter-spacing: -.015em; line-height: 1.28; margin: 0 0 10px; }
 .paper-pair .paper-title { font-size: 1.18rem; }
